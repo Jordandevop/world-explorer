@@ -5,7 +5,7 @@ import Navbar from './components/Navbar/Navbar'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename='/world-explorer/'>
       <Navbar />
       <Routes>
         <Route path="/" element={<HomePage />} />
