@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      const p = new URLSearchParams(window.location.search).get('p')
+      if (p) window.history.replaceState(null, '', '/' + p)
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/world-explorer/favicon.svg" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Explorer</title>
+    <script type="module" crossorigin src="/world-explorer/assets/index-SsKjPY4c.js"></script>
+    <link rel="stylesheet" crossorigin href="/world-explorer/assets/index-CsE2Feki.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
